@@ -1,4 +1,6 @@
-# Ember Banner ⚑
+[![make.fun](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/938433/ember-banner/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/938433/ember-banner/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)# Ember Banner ⚑
 
 A complete turn-based tactics campaign in the browser: four heroes, three
 grid battle maps, and an ash-dark king waiting at the end. Every round, all
