@@ -1,0 +1,19 @@
+/* Ember Banner — page shell. The whole game is drawn on the canvas so the
+   board, turn-order rail and unit card always share one coordinate system. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  background: #14100e radial-gradient(1100px 620px at 50% 38%, #2b211a 0%, #14100e 68%);
+  display: flex; align-items: center; justify-content: center;
+  font-family: Georgia, "Times New Roman", serif;
+  overflow: hidden;
+}
+#wrap { width: min(100vw, calc(100vh * 16 / 9)); }
+canvas {
+  display: block; width: 100%; height: auto;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 1px rgba(255,190,110,.16);
+  outline: none; cursor: pointer; user-select: none; -webkit-user-select: none;
+  touch-action: manipulation;
+}
+canvas:focus-visible { box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 3px rgba(255,190,110,.75); }
